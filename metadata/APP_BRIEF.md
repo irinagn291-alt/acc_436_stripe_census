@@ -1,4 +1,4 @@
-<!-- gf-brief source=5e941a2587cbb3d459edddfc5d63c89807ec5afd2ea2fa7e3c6cd10cced54c2e written=2026-11-30T20:38:43+03:00 -->
+<!-- gf-brief source=79e08f6d2a6990f7f22be1aed280c06629b435aaedfa585a5847f4b41cb4f8a1 written=2026-11-30T20:41:17+03:00 -->
 # Stripe Census
 
 ## What it is
