@@ -148,7 +148,7 @@ struct FieldStation: View {
                                 Image(systemName:"leaf.fill");Rectangle().frame(height:0.8)
                                 Text(verbatim:"\(journal.filed.count) / \(Survey.count)").font(.custom("Courier-Bold",size:13))
                             }.foregroundStyle(ochre)
-                            Text("Stripe Census").font(.custom("Baskerville-Bold",size:52,relativeTo:.largeTitle))
+                            Text("Tigercus").font(.custom("Baskerville-Bold",size:52,relativeTo:.largeTitle))
                                 .tracking(-1.8).multilineTextAlignment(.center).foregroundStyle(paper)
                             GeometryReader { geo in
                                 Image("FieldCover").resizable().scaledToFill().frame(width:geo.size.width,height:geo.size.height).clipped()
@@ -221,7 +221,7 @@ struct FieldStation: View {
             badge("Identify seven daily sightings",journal.days.count,7)
             badge("File all 108 surveys",journal.filed.count,Survey.count)
         }.padding(22).frame(maxWidth:650)}.frame(maxWidth:.infinity).background{ArchivePaper()}
-        .navigationTitle("Stripe Census").navigationBarTitleDisplayMode(.inline)
+        .navigationTitle("Tigercus").navigationBarTitleDisplayMode(.inline)
     }
     private func badge(_ title:LocalizedStringKey,_ n:Int,_ goal:Int)->some View {
         HStack(spacing:14){Image(systemName:n>=goal ? "seal.fill":"seal").font(.largeTitle)

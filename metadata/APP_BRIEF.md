@@ -1,13 +1,13 @@
-<!-- gf-brief source=79e08f6d2a6990f7f22be1aed280c06629b435aaedfa585a5847f4b41cb4f8a1 written=2026-11-30T20:44:59+03:00 -->
-# Stripe Census
+<!-- gf-brief source=baf69954bea97122ee26341b0154663aaab3f3f9d616765f66de0782a697841d written=2026-11-30T21:05:46+03:00 -->
+# Tigercus
 
 ## What it is
 
-Stripe Census is a visual matching puzzle for players who enjoy spot-the-difference and memory challenges. Players identify illustrated tiger flank patterns by comparing the lean and fork of their stripes with archive prints across 108 surveys.
+Tigercus is a visual matching puzzle for players who enjoy spot-the-difference and memory challenges. Players identify illustrated tiger flank patterns by comparing the lean and fork of their stripes with archive prints across 108 surveys.
 
 ## Launch and onboarding
 
-1. A fresh launch opens the “Stripe Census” home screen. The illustrated cover shows “0 / 108” and “Open survey 1”. Below it are “Daily sighting”, “Merit badges”, and the “Expeditions” grid. Each expedition starts at “0/18”.
+1. A fresh launch opens the “Tigercus” home screen. The illustrated cover shows “0 / 108” and “Open survey 1”. Below it are “Daily sighting”, “Merit badges”, and the “Expeditions” grid. Each expedition starts at “0/18”.
 2. Tap “Open survey 1” to open “Survey 1”, headed “Field basics”. The instructions read “Match the tiger’s flank to its archive print. Look at the lean and fork of each stripe.” The field print appears above three choices labeled “A”, “B”, and “C”.
 3. Tap an archive print. A wrong choice is crossed out and “Look again at the stripe tips.” appears. A correct choice shows “First-attempt match” or “Match recorded”, followed by “Next survey” and “Replay”.
 
@@ -17,7 +17,7 @@ There is no separate onboarding screen, setup step, or first-launch prompt. “D
 
 The app uses a home screen and drill-down navigation. There are no tabs, settings screens, or app-authored alerts. Deeper screens have the standard iOS back control, which returns to the previous screen. Numeric examples below use English formatting.
 
-### “Stripe Census”
+### “Tigercus”
 
 - The entire illustrated cover is tappable. “Open survey 1” opens the first survey on a fresh install. The number updates to the current campaign survey, and the cover counter shows the number filed out of 108.
 - “Daily sighting” opens the current daily puzzle.
@@ -35,7 +35,7 @@ The app uses a home screen and drill-down navigation. There are no tabs, setting
 
 ### “Expeditions”
 
-The navigation title is “Expeditions”. The large heading is the selected expedition’s name. Its grid shows 18 tappable stripe thumbnails labeled by survey number, such as “Survey 1” or “Survey 73”. An open circle indicates an unfiled survey, a circled check indicates a filed survey, and a filled seal indicates a recorded first-attempt match. Tap any survey to make it the current campaign survey and open it. Back returns to “Stripe Census”.
+The navigation title is “Expeditions”. The large heading is the selected expedition’s name. Its grid shows 18 tappable stripe thumbnails labeled by survey number, such as “Survey 1” or “Survey 73”. An open circle indicates an unfiled survey, a circled check indicates a filed survey, and a filled seal indicates a recorded first-attempt match. Tap any survey to make it the current campaign survey and open it. Back returns to “Tigercus”.
 
 ### “Survey 1” through “Survey 108”
 
@@ -51,17 +51,17 @@ The field image has the accessibility label “Field print”. Archive choice bu
 
 - “Next survey” appears after a correct campaign match, except on “Survey 108”. It opens the next survey on the same screen, including across expedition boundaries.
 - “Replay” appears after a correct match. It starts a fresh attempt at the same survey.
-- Back returns to the expedition grid or to “Stripe Census”, depending on where the survey was opened.
+- Back returns to the expedition grid or to “Tigercus”, depending on where the survey was opened.
 
 ### “Daily sighting”
 
 The navigation title is “Daily sighting” and the large heading names the expedition the puzzle comes from. The screen adds “Identify on your first attempt for the daily badge.” It uses the same field print, choice labels, instructions, feedback, and “Cover field print” control as the corresponding campaign survey.
 
-A correct first attempt records the day toward “Identify seven daily sightings” and displays “Daily badge earned”. If the day’s puzzle was answered incorrectly before the correct match, it displays “Sighting filed. A new badge challenge opens tomorrow.” “Replay” restarts that day’s puzzle. Back returns to “Stripe Census”.
+A correct first attempt records the day toward “Identify seven daily sightings” and displays “Daily badge earned”. If the day’s puzzle was answered incorrectly before the correct match, it displays “Sighting filed. A new badge challenge opens tomorrow.” “Replay” restarts that day’s puzzle. Back returns to “Tigercus”.
 
 ### “Merit badges”
 
-The navigation title is “Stripe Census” and the large heading is “Merit badges”. Each row shows an outlined or filled seal and a progress count. The rows are read-only. Back returns to the home screen.
+The navigation title is “Tigercus” and the large heading is “Merit badges”. Each row shows an outlined or filled seal and a progress count. The rows are read-only. Back returns to the home screen.
 
 | Badge label | Starting count | What counts |
 |---|---|---|
@@ -77,7 +77,7 @@ English, US English, and UK English use the same wording. The Arabic and Traditi
 
 | English | Arabic | Traditional Chinese |
 |---|---|---|
-| “Stripe Census” | “سجلّ خطوط النمور” | “虎紋調查” |
+| “Tigercus” | “سجلّ خطوط النمور” | “虎紋調查” |
 | “Open survey 1” | “افتح المسح 1” | “開啟調查 1” |
 | “Daily sighting” | “رصد اليوم” | “每日觀察” |
 | “Merit badges” | “شارات الاستحقاق” | “成就徽章” |
@@ -135,7 +135,7 @@ English, US English, and UK English use the same wording. The Arabic and Traditi
 
 All 108 illustrated surveys and all five badge goals are built in. A fresh install has no pre-filed surveys, earned badges, or seeded player progress.
 
-After a cold relaunch, the app opens to “Stripe Census”. Tap the cover’s “Open survey” button with the current survey number to resume the campaign attempt, including crossed-out choices, the memory study state, or the filed result. “Daily sighting” separately resumes that day’s attempt. Filed surveys, first-attempt matches, and earned daily credit persist between launches.
+After a cold relaunch, the app opens to “Tigercus”. Tap the cover’s “Open survey” button with the current survey number to resume the campaign attempt, including crossed-out choices, the memory study state, or the filed result. “Daily sighting” separately resumes that day’s attempt. Filed surveys, first-attempt matches, and earned daily credit persist between launches.
 
 ## Permissions
 
@@ -157,7 +157,7 @@ None. The app uses illustrated stripe patterns and has no barcode or QR scanning
 
 - iPhone and iPad. Minimum iOS or iPadOS 17.0.
 - The app declares portrait, upside-down portrait, and both landscape orientations. Rotation availability follows the device. On wider layouts, the home cover and expedition controls can appear side by side. At accessibility text sizes they stack.
-- The interface is available in English, US English, UK English, Arabic for Saudi Arabia, and Traditional Chinese. Arabic uses right-to-left layout while the stripe comparison still refers to the left edge of each print. The Home Screen app name is “Stripe Census”.
+- The interface is available in English, US English, UK English, Arabic for Saudi Arabia, and Traditional Chinese. Arabic uses right-to-left layout while the stripe comparison still refers to the left edge of each print. The Home Screen app name is “Tigercus”.
 - The same surveys and features are available across regions. “Daily sighting” is chosen by the calendar date in UTC.
 
 ## Category
